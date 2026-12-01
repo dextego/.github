@@ -1,29 +1,35 @@
-# Dextego AI:
+# Dextego
 
-Welcome to the official GitHub repository for Dextego AI. Dextego empowers sales teams navigating intricate B2B sales cycles where trust is paramount. Our AI sales coaching platform transforms consultative sellers into trusted advisors by honing crucial human skills and buyer-specific communication.
+**Pioneering AI-powered Influence Intelligence for sales teams.**
 
-Using advanced behavior analytics, Dextego enables sales reps to roleplay and prepare for the unique decision-makers in their pipeline. Our platform combines expert knowledge, company-specific insights, and specialized AI agents to deliver personalized, gamified coaching through chat and video.
+Dextego uses AI and behavioral science to measure how salespeople influence buyers, uncover communication blind spots, and deliver personalized coaching that helps them win more deals.
 
-By eliminating time-consuming manual coaching, Dextego saves sales leaders 4 hours per seller weekly while shortening sales cycles and boosting win rates. Our timely, targeted support ensures client-facing teams speak the language of their buyers, enhancing performance and efficiency in high-stakes, relationship-driven sales environments. With Dextego, complex sales become opportunities for meaningful and long-term partnerships.
-## About Dextego AI
+Our belief is simple: influence is a skill, not a personality trait. We're making it measurable, coachable, and scalable.
 
-Dextego AI is built on a foundation of proprietary technology developed in-house to ensure a unique and effective training experience. Our AI-driven platform adapts to each user's individual learning pace and style, focusing on human skills development. By continually learning from user interactions, Dextego AI offers personalized growth plans that evolve as you do, ensuring relevance and maximal impact in your professional development.
+## What Dextego does
 
-## Key Features
+**Reads the buyer before the call.** DISC and Big 5 profiles built from public data show each rep how this specific buyer makes decisions, what they need to hear, and what will lose them.
 
-- **Personalized Coaching:** Customized growth plans that adapt to your unique skills and career goals.
-- **AI-Driven Insights:** Proprietary algorithms that enhance the learning experience with each interaction.
-- **Community Interaction:** Engage with a network of professionals to exchange knowledge and experiences.
-- **Real-Time Feedback:** Instant feedback and suggestions to improve learning efficiency and effectiveness.
+**Coaches live, during the call.** Dextego joins the conversation and guides the rep in real time, tailored to your team's playbook. When the buyer goes quiet after pricing, the rep sees what to say next.
 
-## How to Contribute
+**Proves it after the call.** Every call gets an Influence Score, objection tracking, and team reports, so leaders see exactly which behaviors move deals forward.
 
-We welcome contributions from the community, whether it's in the form of features, bug fixes, documentation, or additional tests. Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to make a contribution.
+## Works where your team already works
+
+Dextego pushes call insights into Claude, so sales leaders can build reports on new objections, coaching priorities, and rep progress without learning a new tool.
+
+## Results
+
+Teams using Dextego have raised win rates 15% in 90 days.
+
+## Contributing
+
+We welcome contributions, whether features, bug fixes, documentation, or tests. Please read our CONTRIBUTING.md for guidelines.
 
 ## License
 
-Dextego AI is released under the [MIT License](LICENSE). See the LICENSE file for more details.
+Released under the MIT License. See the LICENSE file for details.
 
-## Contact Us
+## Contact
 
-For support, feedback, or inquiries, please reach out to us at [support@dextego.com](mailto:sean@dextego.com).
+Questions or feedback: support@dextego.com
